@@ -1,7 +1,7 @@
 # BARRELSTORM Dev Wiki
 
 ## Tiled
-- [Tileset Properties](tiled/Tileset-Properties.md)
+- [Tileset Properties](https://github.com/karl5252/BarrelStormWiki/wiki/tiled-Tileset-Properties)
 - [Layers](tiled/Layers.md)
 - [Collision Rules](tiled/Collision-Rules.md)
 - [Spawner Spec](tiled/Spawner.md)
