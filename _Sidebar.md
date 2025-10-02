@@ -8,7 +8,7 @@
 - [Checklist](tiled/Checklist.md)
 
 ## Patterns
-- [Patterns] (https://github.com/karl5252/BarrelStormWiki/wiki/patterns)
+- [Patterns](https://github.com/karl5252/BarrelStormWiki/wiki/patterns)
 - [Data-Driven Approach](patterns/Overview.md)
 - [Pooling](patterns/Pooling.md)
 
