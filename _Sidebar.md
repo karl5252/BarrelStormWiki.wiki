@@ -19,7 +19,7 @@
 
 ## ADRs
 - [Spawn Format](adr/ADR-0001-Spawn-Format.md)
-- [Data Driven](adr/ADR-0002-DataDriven.md)
+- [Data Driven](https://github.com/karl5252/BarrelStormWiki/wiki/Data%E2%80%90Driven-Game-Design)
 
 ## Diary
 - [2025-10-01](diary/2025-10-01.md)
