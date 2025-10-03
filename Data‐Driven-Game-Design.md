@@ -90,8 +90,8 @@ trigger=onEnter_A
 ## Migration Plan
 1. **Keep MVP** spawner (dumb loop) for now.
 2. Add a **config loader + schema validation** (e.g., Zod/ajv) for weapon/enemy/spawn data.
-3. Replace infinite spawns with a **scheduler ** respecting count/interval/maxAlive.
-4. Add **trigger bus** so spawners can subscribe to map events (onEnter_X, onTimer_Y).
+3. Replace infinite spawns with a **scheduler ** respecting `count/interval/maxAlive`.
+4. Add **trigger bus** so spawners can subscribe to map events (`onEnter_X, onTimer_Y`).
 5. Move in-code objects → external JSON (hot-reload later).
 
 ## Validation & Tooling
