@@ -16,7 +16,7 @@ Status key:
   - **Weapon:** Small projectile orbs  
   - **Role:** Harassment / hit-and-run  
 
-- [x] **Heavy Tank**  
+- [] **Heavy Tank**  
   Slowest tank, gradual turning (inertia-based).  
   - **Damage:** Heavy  
   - **Reload:** Low speed  
@@ -25,7 +25,7 @@ Status key:
   - **Weapon:** Large projectile orbs  
   - **Role:** Frontline bruiser  
 
-- [x] **Plasma Tank**  
+- [] **Plasma Tank**  
   Charging specialist.  
   - **Damage:** Devastating charged beam  
   - **Reload:** Requires stationary charge (lowest fire rate)  
@@ -34,7 +34,7 @@ Status key:
   - **Weapon:** White-hot plasma beam  
   - **Role:** Area denial / burst DPS  
 
-- [x] **Laser Tank**  
+- [] **Laser Tank**  
   Precision shooter.  
   - **Damage:** High  
   - **Reload:** Instant-hit, lowest reload time (beam)  
@@ -42,7 +42,7 @@ Status key:
   - **Weapon:** Colored laser beam (player-colored)  
   - **Role:** Glass cannon sniper  
 
-- [x] **MRL Tank** (Multiple Rocket Launcher)  
+- [] **MRL Tank** (Multiple Rocket Launcher)  
   Mid-speed artillery.  
   - **Damage:** Superb (rockets/artillery)  
   - **Reload:** Longest reload time  
