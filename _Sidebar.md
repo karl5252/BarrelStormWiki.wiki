@@ -10,12 +10,12 @@
 
 ## Patterns
 - [Patterns](https://github.com/karl5252/BarrelStormWiki/wiki/patterns)
-- [Data-Driven Approach](patterns/Overview.md)
-- [Pooling](patterns/Pooling.md)
+- [Data-Driven Approach](https://github.com/karl5252/BarrelStormWiki/wiki/Data%E2%80%90Driven-Pattern-Overview)
+- [Pooling](https://github.com/karl5252/BarrelStormWiki/wiki/Pooling)
 
 ## Runbook
-- [Build](runbook/Build.md)
-- [Release](runbook/Release.md)
+- [Build](https://github.com/karl5252/BarrelStormWiki/wiki/Build)
+- [Release](https://github.com/karl5252/BarrelStormWiki/wiki/Release)
 
 ## ADRs
 - [Spawn Format](adr/ADR-0001-Spawn-Format.md)
