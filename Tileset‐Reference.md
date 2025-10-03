@@ -5,14 +5,16 @@ Tileset source: `tilesets/tilemap_1.png`
 
 ---
 
+
+
 ## Terrain Tiles
 
 | Preview | Name     | Properties                                | Notes                  |
 |---------|----------|-------------------------------------------|------------------------|
-| ![Brick](../img/tileset/brick.png)       | Brick      | `collides: true`<br>`destructible: true` | Breakable wall (bullets destroy) |
-| ![Concrete](../img/tileset/concrete.png) | Concrete   | `collides: true`                           | Indestructible wall |
-| ![Water](../img/tileset/water.png)       | Water      | `type: "water"`                            | Blocks tanks, bullets pass through |
-| ![Ice](../img/tileset/ice.png)           | Ice        | `type: "ice"`                              | Slippery movement, no blocking |
+| <img width="64" height="64" alt="brick" src="https://github.com/user-attachments/assets/34c31286-cd57-41e8-9c8e-d6461efb9580" />| Brick      | `collides: true`<br>`destructible: true` | Breakable wall (bullets destroy) |
+| <img width="64" height="64" alt="concrete" src="https://github.com/user-attachments/assets/cdc8e47c-0507-48b8-8d50-d39200a1efa3" /> | Concrete   | `collides: true`                           | Indestructible wall |
+| <img width="64" height="64" alt="water" src="https://github.com/user-attachments/assets/bbca2e7b-fd02-4c6c-84fb-a388d8670649" /> | Water      | `type: "water"`                            | Blocks tanks, bullets pass through |
+| <img width="64" height="64" alt="ice" src="https://github.com/user-attachments/assets/f9c82c53-a165-496e-b66f-8a6450016a82" /> | Ice        | `type: "ice"`                              | Slippery movement, no blocking |
 
 ---
 
@@ -20,9 +22,9 @@ Tileset source: `tilesets/tilemap_1.png`
 
 | Preview | Spawner Name   | Default Properties                              | Notes |
 |---------|----------------|------------------------------------------------|-------|
-| ![Turret Spawner](../img/tileset/spawner_turret.png)   | Turret Spawner   | `spawn_type: turret`<br>`team: red` | Enemy defense point |
-| ![Berserker Spawner](../img/tileset/spawner_berserk.png) | Berserker Spawner | `spawn_type: berserker`<br>`team: red` | Enemy assault unit |
-| ![Player Spawner](../img/tileset/spawner_player.png)   | Player Spawner   | `spawn_type: player`<br>`player_id: X`<br>`team: blue` | Starting position |
+| <img width="64" height="64" alt="turret_spawner" src="https://github.com/user-attachments/assets/bdc6e4ce-60a4-4678-b4a1-0a98d24e9036" />   | Turret Spawner   | `spawn_type: turret`<br>`team: red` | Enemy defense point |
+| <img width="64" height="64" alt="spawner" src="https://github.com/user-attachments/assets/315e9d98-cfad-4724-a17c-440eaf5f2df1" /> | Berserker Spawner | `spawn_type: berserker`<br>`team: red` | Enemy assault unit |
+| <img width="64" height="64" alt="spawner" src="https://github.com/user-attachments/assets/315e9d98-cfad-4724-a17c-440eaf5f2df1" />  | Player Spawner   | `spawn_type: player`<br>`player_id: X`<br>`team: blue` | Starting position |
 
 ---
 
