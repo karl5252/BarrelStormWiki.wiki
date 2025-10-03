@@ -2,10 +2,11 @@
 
 ## Tiled
 - [Tileset Properties](https://github.com/karl5252/BarrelStormWiki/wiki/tiled-Tileset-Properties)
-- [Layers](tiled/Layers.md)
-- [Collision Rules](tiled/Collision-Rules.md)
-- [Spawner Spec](tiled/Spawner.md)
+- [Layers](https://github.com/karl5252/BarrelStormWiki/wiki/tiled-Layers)
+- [Collision Rules](https://github.com/karl5252/BarrelStormWiki/wiki/tiled-Collision%E2%80%90Rules)
+- [Spawner Spec](https://github.com/karl5252/BarrelStormWiki/wiki/tiled-Spawner)
 - [Checklist](tiled/Checklist.md)
+- [Tile Reference](https://github.com/karl5252/BarrelStormWiki/wiki/Tileset%E2%80%90Reference)
 
 ## Patterns
 - [Patterns](https://github.com/karl5252/BarrelStormWiki/wiki/patterns)
