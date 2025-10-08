@@ -25,7 +25,7 @@ Tileset source: `tilesets/tilemap_1.png`
 | <img width="64" height="64" alt="turret_spawner" src="https://github.com/user-attachments/assets/bdc6e4ce-60a4-4678-b4a1-0a98d24e9036" />   | Turret Spawner   | `spawn_type: turret`<br>`team: red` | Enemy defense point |
 | <img width="64" height="64" alt="spawner" src="https://github.com/user-attachments/assets/315e9d98-cfad-4724-a17c-440eaf5f2df1" /> | Berserker Spawner | `spawn_type: berserker`<br>`team: red` | Enemy assault unit |
 | <img width="64" height="64" alt="spawner" src="https://github.com/user-attachments/assets/315e9d98-cfad-4724-a17c-440eaf5f2df1" />  | Player Spawner   | `spawn_type: player`<br>`player_id: X`<br>`team: blue` | Starting position |
-|<img width="129" height="128" alt="image" src="https://github.com/user-attachments/assets/6c4fba8c-4ee2-4e05-bbfe-62e57ff85239" />| Chassis fabricator|`chassis_type: basic`<br> `timeout:30000`|
+|<img width="129" height="128" alt="image" src="https://github.com/user-attachments/assets/6c4fba8c-4ee2-4e05-bbfe-62e57ff85239" />| Chassis fabricator|`chassis_type: basic`<br> `timeout:30000`| Spawns chassis of given type, can be used as lure in defensive scenarios |
 
 ---
 
