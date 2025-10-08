@@ -24,4 +24,4 @@
 - [Data Driven](https://github.com/karl5252/BarrelStormWiki/wiki/Data%E2%80%90Driven-Game-Design)
 
 ## Diary
-- [2025-10-01](diary/2025-10-01.md)
+- Release Notes/[1.2.0](https://github.com/karl5252/BarrelStormWiki/wiki/version--1.2.0-Release-notes))
