@@ -1,9 +1,9 @@
 # Wave System - Visual Guide
 
-## The Problem Encountered
+## The Problem You Encountered
 
 ```
-Stage2 with waves:
+Your Stage2 with waves:
 ╔════════════════════════════════════════╗
 ║  🎮 Player                             ║
 ║                                        ║
@@ -20,7 +20,7 @@ Stage2 with waves:
 
 Total: 1 player + 12 map + 3 wave = 16 tanks!
 Wave counter: "3 enemies remaining"
-Reality: Player see 15 enemies! ❌ CONFUSING!
+Reality: You see 15 enemies! ❌ CONFUSING!
 ```
 
 ## The Solution: Pure Wave Mode
@@ -42,7 +42,7 @@ Stage2 with pureWaveMode: true
 
 Total: 1 player + 3 wave = 4 tanks
 Wave counter: "3 enemies remaining"
-Reality: Player see 3 enemies! ✅ CLEAR!
+Reality: You see 3 enemies! ✅ CLEAR!
 ```
 
 ---
@@ -271,22 +271,25 @@ export class BossStage extends BaseStage {
 
 ### For Pure Wave Stages
 
+**IMPORTANT: You still need spawn positions in your map!**
+
+The wave system needs to know WHERE to spawn enemies, even though it doesn't spawn them at the start.
+
 **Tiled Map Layout:**
 ```
 ✅ DO include:
-- Player spawn (1)
+- Player spawn (1) ← Spawns at start
+- Enemy spawn positions (3-5) ← Used by wave spawner, NOT spawned at start
 - Terrain features
 - Destructible walls
 - Cover objects
 - Powerup spawn points
 
 ❌ DON'T include:
-- Enemy spawn points
-- Turret spawn points
-- Any hostile entities
+- Too many spawn positions (keep it reasonable)
 ```
 
-**Example arena_empty.tmx:**
+**Example arena_wave.tmx:**
 ```
 Object Layer: Spawn
 ├─ Object 1: Player Spawn
@@ -295,6 +298,34 @@ Object Layer: Spawn
 │  │  ├─ team: "blue"
 │  │  └─ player_id: 1
 │  └─ Position: Center of map
+│
+├─ Object 2: Enemy Spawn Point 1
+│  ├─ Class: spawn_point
+│  ├─ Properties:
+│  │  ├─ spawn_type: "berserker"
+│  │  └─ team: "red"
+│  └─ Position: Top-left corner
+│
+├─ Object 3: Enemy Spawn Point 2
+│  ├─ Class: spawn_point
+│  ├─ Properties:
+│  │  ├─ spawn_type: "berserker"
+│  │  └─ team: "red"
+│  └─ Position: Top-right corner
+│
+├─ Object 4: Enemy Spawn Point 3
+│  ├─ Class: spawn_point
+│  ├─ Properties:
+│  │  ├─ spawn_type: "berserker"
+│  │  └─ team: "red"
+│  └─ Position: Bottom-left corner
+│
+└─ Object 5: Enemy Spawn Point 4
+   ├─ Class: spawn_point
+   ├─ Properties:
+   │  ├─ spawn_type: "turret"
+   │  └─ team: "red"
+   └─ Position: Bottom-right corner
 
 Tile Layer: Terrain
 ├─ Walls around edges
@@ -304,6 +335,12 @@ Tile Layer: Terrain
 Tile Layer: Forest (optional)
 └─ Visual variety
 ```
+
+**What Happens:**
+1. **At stage start**: Only player spawns at Object 1
+2. **When Wave 1 starts**: Wave enemies spawn at Objects 2-5 (randomly chosen)
+3. **When Wave 2 starts**: More enemies spawn at Objects 2-5 again
+4. The spawn positions are REUSED for each wave
 
 ---
 
